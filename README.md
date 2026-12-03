@@ -129,7 +129,7 @@ The strongest defensible conclusion is that **the sampled 4AKE domain motions va
 <h3> Publication Status</h3>
 
 
-The visual story stands on its own. If we later pursue a preprint, it should wait for the simulation protocol, predicted-structure provenance, trajectory/replicate accounting, and checks of statistical uncertainty and water-diffusion analysis. See the optional [preprint draft](docs/PREPRINT_DRAFT.md) and [methods checklist](docs/METHODS_TO_RECOVER.md).
+The visual story stands on its own. If we later pursue a preprint, it should wait for the trajectory/replicate accounting, and checks of statistical uncertainty and water-diffusion analysis. See the optional [preprint draft](docs/PREPRINT_DRAFT.md) and [methods checklist](docs/METHODS_TO_RECOVER.md).
 </div>
 
 ![](https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:8b0000,100:000000)
